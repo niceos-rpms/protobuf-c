@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:protobuf-c:protobuf-c:*:*:*:*:*:*:*:*",
+      "reason": "github protobuf-c/protobuf-c"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libtool",
+      "make",
+      "pkgconfig(protobuf)"
+    ],
+    "Requires": [
+      "pkgconfig(protobuf)",
+      "protobuf(x86-64)",
+      "protobuf-c(x86-64) = 1.5.2-1",
+      "protobuf-c-compiler(x86-64) = 1.5.2-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/protobuf-c@1.5.2-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d0f9962d93451c34eff7b2a87ec7cd5dffb9cd850fa56f10686f78e1c971efbb",
+  "metadata_format": 2,
+  "package_dir": "protobuf-c",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/protobuf-c.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "protobuf-c-1.5.2.tar.gz",
+        "gost12": "c3f4575a41966a9c7c9ffc4480c24d847c488445768fbc3636a2923189c6487a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "protobuf-c-1.5.2.tar.gz",
+        "remote_url": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz",
+        "sha256": "e2c86271873a79c92b58fef7ebf8de1aa0df4738347a8bd5d4e65a80a16d0d24",
+        "size": 532447,
+        "token": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz",
+        "wanted": "protobuf-c-1.5.2.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.5.2-1",
+    "gost12": "d431825d660cc7cfc30a87590c0fe31718dfb37364e2ae75bb5844d29ff48ca1",
+    "license": "BSD-2-Clause",
+    "name_tag": "protobuf-c",
+    "preprocessed_sha256": "585b70f39b1ea2e8e77ea4da7e664c0d3017f14ec94e15327b550043aa92f885",
+    "release": "1",
+    "sha256": "782a07254dddcfb4512e8d67c9a7849ddbe88ec3af8eb9263617a35989fa9334",
+    "summary": "Google Protocol Buffers implementation in C language",
+    "url": "https://github.com/protobuf-c/protobuf-c",
+    "version": "1.5.2"
+  },
+  "upstream_hints": {
+    "github": [
+      "protobuf-c/protobuf-c"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

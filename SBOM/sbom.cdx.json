@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/protobuf-c/protobuf-c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "protobuf-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "protobuf-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "782a07254dddcfb4512e8d67c9a7849ddbe88ec3af8eb9263617a35989fa9334"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d0f9962d93451c34eff7b2a87ec7cd5dffb9cd850fa56f10686f78e1c971efbb"
+        }
+      ],
+      "purl": "pkg:rpm/protobuf-c@1.5.2-1",
+      "type": "library",
+      "version": "1.5.2-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e2c86271873a79c92b58fef7ebf8de1aa0df4738347a8bd5d4e65a80a16d0d24"
+        }
+      ],
+      "name": "protobuf-c-1.5.2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "protobuf-c-1.5.2.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/protobuf-c/protobuf-c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "protobuf-c",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "protobuf-c"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.5.2-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "782a07254dddcfb4512e8d67c9a7849ddbe88ec3af8eb9263617a35989fa9334"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d0f9962d93451c34eff7b2a87ec7cd5dffb9cd850fa56f10686f78e1c971efbb"
+        }
+      ],
+      "purl": "pkg:rpm/protobuf-c@1.5.2-1",
+      "type": "library",
+      "version": "1.5.2-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

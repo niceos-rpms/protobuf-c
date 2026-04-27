@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "protobuf-c-1.5.2.tar.gz",
+      "gost12": "c3f4575a41966a9c7c9ffc4480c24d847c488445768fbc3636a2923189c6487a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "protobuf-c-1.5.2.tar.gz",
+      "remote_url": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz",
+      "sha256": "e2c86271873a79c92b58fef7ebf8de1aa0df4738347a8bd5d4e65a80a16d0d24",
+      "size": 532447,
+      "token": "https://github.com/protobuf-c/protobuf-c/releases/download/v1.5.2/protobuf-c-1.5.2.tar.gz",
+      "wanted": "protobuf-c-1.5.2.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "protobuf-c",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.5.2-1",
+    "name": "protobuf-c",
+    "release": "1",
+    "version": "1.5.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "protobuf-c.spec",
+    "gost12": "d431825d660cc7cfc30a87590c0fe31718dfb37364e2ae75bb5844d29ff48ca1",
+    "preprocessed_sha256": "585b70f39b1ea2e8e77ea4da7e664c0d3017f14ec94e15327b550043aa92f885",
+    "sha256": "782a07254dddcfb4512e8d67c9a7849ddbe88ec3af8eb9263617a35989fa9334"
+  }
+}
